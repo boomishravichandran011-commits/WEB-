@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Boomish's AI ToolKit – Build the Future with AI Bots</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================
+       NAVIGATION
+  ============================= -->
+  <nav>
+    <div class="logo">Boomish's AI ToolKit</div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#bots">Bots</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#devtools">Developers</a></li>
+      <li><a href="#community">About</a></li>
+    </ul>
+    <button class="nav-cta" onclick="scrollTo('contact')">Get Started</button>
+  </nav>
+
+  <!-- ============================
+       HERO SECTION
+  ============================= -->
+  <section class="hero">
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+    <div class="hero-content">
+      <div class="hero-badge">⚡ AI-Powered Bot Platform</div>
+      <h1><span class="gradient-text">Build the Future<br>with AI Bots</span></h1>
+      <p>Create, customize, and deploy powerful AI chatbots with Photophilo. From concept to live bot in minutes.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="scrollTo('bots')">Explore Bots</button>
+        <button class="btn-ghost" onclick="scrollTo('how')">Start Building</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          
+        </div>
+        <div class="stat">
+          
+        </div>
+        <div class="stat">
+         
+        </div>
+        <div class="stat">
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FEATURES SECTION
+  ============================= -->
+  <section id="features">
+    <div class="container text-center">
+      <div class="section-label">Platform Capabilities</div>
+      <h2 class="section-title gradient-text">Everything you need to build smart AI</h2>
+      <p class="section-sub">A full-stack platform for AI bot creation, from design to deployment to analytics.</p>
+      <div class="features-grid">
+
+        <div class="feat-card">
+          <div class="feat-icon ic-purple">🤖</div>
+          <h3>AI Bot Creation</h3>
+          <p>Build intelligent bots from scratch with our visual editor and pre-trained foundation models.</p>
+        </div>
+
+        <div class="feat-card">
+          <div class="feat-icon ic-blue">🎨</div>
+          <h3>Custom Chatbot Dev</h3>
+          <p>Design unique personalities, knowledge bases, and conversation flows tailored to your brand.</p>
+        </div>
+
+        <div class="feat-card">
+          <div class="feat-icon ic-neon">⚙️</div>
+          <h3>Automation Tools</h3>
+          <p>Automate workflows, triggers, and integrations with a powerful no-code automation engine.</p>
+        </div>
+
+        <div class="feat-card">
+          <div class="feat-icon ic-pink">💬</div>
+          <h3>Smart Conversations</h3>
+          <p>Context-aware, multi-turn dialogues that feel natural and intelligent to every user.</p>
+        </div>
+
+        <div class="feat-card">
+          <div class="feat-icon ic-green">🔌</div>
+          <h3>Easy API Integration</h3>
+          <p>Connect to any platform in minutes via REST API, webhooks, and 50+ native integrations.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       BOT SHOWCASE SECTION
+  ============================= -->
+  <section id="bots">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label">Bot Showcase</div>
+        <h2 class="section-title gradient-text">Meet the AI Bots</h2>
+        <p class="section-sub" style="margin: 0 auto 3.5rem;">Explore intelligent bots built and deployed on the Photophilo platform.</p>
+      </div>
+      <div class="bots-grid">
+
+        <div class="bot-card">
+          <div class="bot-avatar" style="background: rgba(34,211,238,0.12);">🎧</div>
+          <span class="bot-tag tag-support">SUPPORT</span>
+          <h3>Aria – Support Pro</h3>
+          <p>24/7 AI customer support agent with smart ticket routing, instant answers, and escalation handling.</p>
+          <button class="btn-demo" onclick="openDemo('Aria', 'Hi! I\'m Aria, your support specialist. How can I help you today?')">▶ Try Demo</button>
+        </div>
+
+        <div class="bot-card">
+          <div class="bot-avatar" style="background: rgba(168,85,247,0.12);">📈</div>
+          <span class="bot-tag tag-sales">SALES</span>
+          <h3>Nova – Sales Assistant</h3>
+          <p>Converts visitors into customers with personalized product recommendations and smart lead qualification.</p>
+          <button class="btn-demo" onclick="openDemo('Nova', 'Hey there! I\'m Nova. Looking for something specific today? Let me help you find the perfect match.')">▶ Try Demo</button>
+        </div>
+
+        <div class="bot-card">
+          <div class="bot-avatar" style="background: rgba(236,72,153,0.12);">✍️</div>
+          <span class="bot-tag tag-creative">CREATIVE</span>
+          <h3>Lyra – Content Creator</h3>
+          <p>Generates blog posts, ad copy, social captions, and creative content at scale in your brand voice.</p>
+          <button class="btn-demo" onclick="openDemo('Lyra', 'Hello! I\'m Lyra 🎨 Give me a topic and I\'ll craft compelling content for you instantly.')">▶ Try Demo</button>
+        </div>
+
+        <div class="bot-card">
+          <div class="bot-avatar" style="background: rgba(59,130,246,0.12);">📊</div>
+          <span class="bot-tag tag-data">DATA</span>
+          <h3>Orion – Data Analyst</h3>
+          <p>Ask questions in plain English and get instant data insights, charts, and trend analysis from your datasets.</p>
+          <button class="btn-demo" onclick="openDemo('Orion', 'Hello, I\'m Orion. Share your data or ask me any analytics question — I\'ll break it down clearly.')">▶ Try Demo</button>
+        </div>
+
+        <div class="bot-card">
+          <div class="bot-avatar" style="background: rgba(34,197,94,0.12);">🛠️</div>
+          <span class="bot-tag tag-devops">DEVOPS</span>
+          <h3>Helix – Dev Assistant</h3>
+          <p>Debug code, generate snippets, explain errors, and automate CI/CD queries right in your dev workflow.</p>
+          <button class="btn-demo" onclick="openDemo('Helix', 'Hey dev! I\'m Helix. Paste your code or describe your issue and I\'ll help you ship faster.')">▶ Try Demo</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       HOW IT WORKS SECTION
+  ============================= -->
+  <section id="how">
+    <div class="container text-center">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title gradient-text">From idea to live bot in 4 steps</h2>
+      <p class="section-sub">A streamlined process so you spend less time setting up and more time building.</p>
+      <div class="steps">
+
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Create your AI bot</h3>
+          <p>Pick a template or start from scratch. Define your bot's name, purpose, and personality in minutes.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Customize behavior</h3>
+          <p>Train on your own data, fine-tune conversation flows, and set rules and guardrails with ease.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Test & refine</h3>
+          <p>Use the live sandbox to simulate real conversations and iterate until your bot is perfect.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Deploy everywhere</h3>
+          <p>Launch on your website, mobile app, Slack, WhatsApp, or any platform via our one-click deploy.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       DEVELOPER TOOLS SECTION
+  ============================= -->
+  <section id="devtools">
+    <div class="container">
+      <div class="devtools-wrap">
+
+        <div class="devtools-left">
+          <div class="section-label">Developer Tools</div>
+          <h2 class="section-title">Built for builders</h2>
+          <p class="section-sub" style="margin-bottom: 2rem;">Everything developers need to integrate, extend, and scale AI bots in their stack.</p>
+          <div class="devtools-list">
+
+            <div class="dev-item">
+              <div class="dev-dot">🔑</div>
+              <div>
+                <h4>REST API Access</h4>
+                <p>Full programmatic control over bot creation, training, and messaging via our documented API.</p>
+              </div>
+            </div>
+
+            <div class="dev-item">
+              <div class="dev-dot">🎛️</div>
+              <div>
+                <h4>Bot Customization SDK</h4>
+                <p>JavaScript, Python, and Go SDKs to customize bot behavior and embed it anywhere.</p>
+              </div>
+            </div>
+
+            <div class="dev-item">
+              <div class="dev-dot">🔗</div>
+              <div>
+                <h4>Integration Support</h4>
+                <p>Native connectors for Slack, Notion, Salesforce, HubSpot, Shopify, and 50+ more tools.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="code-panel">
+          <pre>
+<span class="cm">// Deploy your bot in seconds</span>
+<span class="ck">import</span> { Photophilo } <span class="ck">from</span> <span class="cs">'@photophilo/sdk'</span>
+
+<span class="ck">const</span> bot = <span class="ck">new</span> Photophilo({
+  apiKey: <span class="cs">'pp_live_••••••••'</span>,
+  botId:  <span class="cv">'aria-support-pro'</span>
+})
+
+<span class="ck">const</span> reply = <span class="ck">await</span> bot.chat({
+  message: <span class="cs">'How do I reset my password?'</span>,
+  userId:  <span class="cv">'user_42'</span>
+})
+
+console.log(reply.text)
+<span class="cm">// → "Sure! Click Forgot Password on the login page…"</span>
+          </pre>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       COMMUNITY / ABOUT SECTION
+  ============================= -->
+  <section id="community">
+    <div class="container">
+      <div class="vision-wrap">
+
+        <div class="vision-text">
+          <div class="section-label">Our Vision</div>
+          <h2>Democratizing AI for everyone</h2>
+          <p>Photophilo was born from a simple belief — AI shouldn't be locked behind research labs and billion-dollar budgets. Every developer, startup, and creator deserves access to world-class conversational AI.</p>
+          <p>We're building an open, vibrant ecosystem where intelligent bots are as easy to create and deploy as a website, empowering a new generation of AI-native applications.</p>
+          <button class="btn-primary" style="margin-top: 1rem;" onclick="scrollTo('contact')">Join the Movement</button>
+        </div>
+
+        <div class="vision-cards">
+
+          <div class="vision-mini">
+            <div class="vm-icon">🌍</div>
+            <div>
+              <div class="vm-title">Open Ecosystem</div>
+              <div class="vm-desc">Share, remix, and build on bots created by the global Photophilo community.</div>
+            </div>
+          </div>
+
+          <div class="vision-mini">
+            <div class="vm-icon">🔒</div>
+            <div>
+              <div class="vm-title">Privacy First</div>
+              <div class="vm-desc">Your data stays yours. End-to-end encryption and GDPR compliance by default.</div>
+            </div>
+          </div>
+
+          <div class="vision-mini">
+            <div class="vm-icon">⚡</div>
+            <div>
+              <div class="vm-title">Always Innovating</div>
+              <div class="vm-desc">We ship weekly — new models, features, and integrations driven by community feedback.</div>
+            </div>
+          </div>
+
+          <div class="vision-mini">
+            <div class="vm-icon">🤝</div>
+            <div>
+              <div class="vm-title">Thriving Community</div>
+              <div class="vm-desc">500+ developers collaborating on Discord, GitHub, and our monthly AI Builds showcase.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       CONTACT / CTA SECTION
+  ============================= -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-box">
+        <div class="section-label" style="margin-bottom: .8rem;">Join Photophilo</div>
+        <h2 class="gradient-text">Ready to build your first AI bot?</h2>
+        <p>Sign up free and launch your first intelligent chatbot today. No credit card required.</p>
+        <div class="cta-btns">
+          <button class="btn-primary">🚀 Create Free Account</button>
+          <button class="btn-ghost">📖 Read the Docs</button>
+        </div>
+        <div class="cta-links">
+          <a href="#">💬 Join Discord</a>
+          <a href="#">🐙 GitHub</a>
+          <a href="#"> Twitter / X</a>
+          <a href="#">📧 Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- ============================
+       FOOTER
+  ============================= -->
+  <footer>
+    <div class="footer-logo">Photophilo</div>
+    <p>© 2026 Photophilo · Built for the future of AI · All rights reserved</p>
+  </footer>
+
+  <!-- ============================
+       DEMO MODAL
+  ============================= -->
+  <div id="modal" class="modal-overlay" onclick="if(event.target===this) closeDemo()">
+    <div class="modal">
+      <button class="modal-close" onclick="closeDemo()">✕</button>
+      <div style="margin-bottom: 1rem;">
+        <div class="modal-title" id="modal-title"></div>
+        <div class="modal-subtitle">Interactive demo · Powered by Photophilo</div>
+      </div>
+      <div class="chat-area" id="chat-area"></div>
+      <div class="chat-input-wrap">
+        <input class="chat-input" id="chat-input" placeholder="Type a message…" onkeydown="if(event.key==='Enter') sendChat()" />
+        <button class="chat-send" onclick="sendChat()">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
